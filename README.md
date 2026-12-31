@@ -1,2 +1,1 @@
-# DAY-5-ASSIGNMENT
-DAY 5 ASSIGNMENT
+My Python Lab Project
